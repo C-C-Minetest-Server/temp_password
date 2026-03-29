@@ -1,5 +1,8 @@
 # textdomain: temp_password
 
+Temporary Passwords=
+Assign temporary passwords to accounts=
+
 ##[ src/cmd.lua ]##
 Temporary Password Generated=
 OK=
